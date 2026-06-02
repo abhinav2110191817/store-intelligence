@@ -1,0 +1,23 @@
+# Challenge data must not be committed.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.xlsx
+*.xls
+raw_data/
+clips/
+cctv/
+
+# Runtime outputs
+*.sqlite3
+*.db
+events.jsonl
+coverage.xml
+.coverage
+htmlcov/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/

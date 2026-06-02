@@ -1,0 +1,15 @@
+{
+  "store_id": "STORE_BLR_002",
+  "store_name": "Brigade Bangalore",
+  "open_hours": {"start": "10:00", "end": "22:00", "timezone": "Asia/Kolkata"},
+  "cameras": [
+    {"camera_id": "CAM_ENTRY_01", "role": "entry_exit", "zones": ["ENTRY_THRESHOLD"]},
+    {"camera_id": "CAM_FLOOR_01", "role": "main_floor", "zones": ["SKINCARE", "MAKEUP"]},
+    {"camera_id": "CAM_BILLING_01", "role": "billing", "zones": ["BILLING"]}
+  ],
+  "zones": [
+    {"zone_id": "SKINCARE", "display_name": "Skincare"},
+    {"zone_id": "MAKEUP", "display_name": "Makeup"},
+    {"zone_id": "BILLING", "display_name": "Billing Counter"}
+  ]
+}
